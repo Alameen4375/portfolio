@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" type="image/iconlink.jpg" href="image/iconlink.jpg" />
+     <link
+      rel="stylesheet"
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+    />
+</head>
+<body>
+
+<div id="load_video_container">
+    <video id="load_video" autoplay muted playsinline>
+        <source src="image/car loading animtion.mp4" type="video/mp4">
+    </video>
+
+    <div id="load_video_text">Loading...</div>
+</div>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+<a href="https://wa.me/918870434582?text=Hello%20I%20saw%20your%20portfolio!"
+   target="_blank"
+   id="wa_float_btn">
+  <img src="https://cdn-icons-png.flaticon.com/512/124/124034.png" alt="WhatsApp" id="wa_float_icon">
+</a>
+
+<!-- Background Video -->
+<video autoplay muted loop class="video-bg">
+    <source src="image/bg video (1).mp4" type="video/mp4">
+</video>
+
+<!-- Navbar -->
+<nav>
+   <a href="#home"><img src="image/icon1.png" alt="Logo"></a> 
+   
+    <div class="nav-links" id="navLinks">
+        <a href="#home" class="menu-item">Home</a>
+        <a href="#about-us" class="menu-item">About Us</a>
+        <a href="#our-service" class="menu-item">Services</a>
+        <a href="#contact-section" class="menu-item">Contacts</a>
+        <a href="#contact-section" class="get-started menu-item" style="color: white;">Get Started</a>
+    </div>
+
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+    </div>
+</nav>
+
+
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+    <h1>Innovative Java Full Stack Developer Crafting Seamless Web Solutions with Clean Code, Scalable Systems, and Creative Frontend Design</h1>
+    <p>Full Stack Java Developer turning complex problems into elegant, efficient, and high-performing digital solutions for web and mobile.</p>
+</section>
+<!-- About Section -->
+    <div class="bgcolour">
+<section id="about" >
+  <!-- Heading -->
+  <div id="about-us" class="about-headline" >
+    <h2>About <span class="accent">Me</span></h2>
+  </div>
+
+  <!-- LEFT: PHOTO -->
+  <div class="about-photo" claass="circle" >
+    <!-- replace src with your photo (square recommended) -->
+    <img src="image/image.jpg" alt="Profile">
+      <div class="circle"></div>
+  </div>
+
+  <!-- RIGHT: CONTENT -->
+  <div class="about-content">
+    <!-- I am a ... (animated loop) -->
+    <div class="iam-line" aria-label="Animated roles">
+      <span class="iam-label">I Am A</span>
+      <div style="min-width:12ch">
+        <div id="firstText"  class="animate text">
+          <span style="--i:1">W</span><span style="--i:2">e</span><span style="--i:3">b</span>&nbsp;
+          <span style="--i:4">D</span><span style="--i:5">e</span><span style="--i:6">s</span>
+          <span style="--i:7">i</span><span style="--i:8">g</span><span style="--i:9">n</span>
+          <span style="--i:10">e</span><span style="--i:11">r</span>
+        </div>
+
+        <div id="secondText" class="animate text hidden">
+          <span style="--i:1">U</span><span style="--i:2">I</span>&nbsp;
+          <span style="--i:3">D</span><span style="--i:4">e</span><span style="--i:5">v</span>
+          <span style="--i:6">e</span><span style="--i:7">l</span><span style="--i:8">o</span>
+          <span style="--i:9">p</span><span style="--i:10">e</span><span style="--i:11">r</span>
+        </div>
+
+        <div id="thirdText" class="animate text hidden">
+          <span style="--i:1">J</span><span style="--i:2">a</span><span style="--i:3">v</span>
+          <span style="--i:4">a</span>&nbsp;
+          <span style="--i:5">D</span><span style="--i:6">e</span><span style="--i:7">v</span>
+          <span style="--i:8">e</span><span style="--i:9">l</span><span style="--i:10">o</span>
+          <span style="--i:11">p</span><span style="--i:12">e</span><span style="--i:13">r</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Paragraph -->
+    <p class="about-text">
+      Hi, I'm <b>AMEEN</b>, A <b>Java Full Stack Developer</b> who loves turning ideas into real web
+      applications. I work with <b>Java, Spring Boot, MySQL</b> on the backend, and
+      <b>HTML, CSS, JavaScript, React</b> on the frontend. I enjoy building clean,
+      responsive websites and solving technical problems with smart solutions.
+      Learning new tools, improving my code, and staying updated with the latest
+      tech is what keeps me motivated.
+    </p>
+
+    <!-- Socials -->
+    <div class="socials">
+      <a href="https://www.facebook.com/abdurrhuman592"
+              ><i class="bx bxl-facebook"></i
+            ></a>
+            <a href="https://x.com/Alameen4375"
+              ><i class="bx bxl-twitter"></i
+            ></a>
+            <a href="https://www.instagram.com/mr_amee_3/"
+              ><i class="bx bxl-instagram"></i
+            ></a>
+            <a href="https://github.com/Alameen4375"
+              ><i class="bx bxl-github"></i
+            ></a>
+            <a href="https://www.linkedin.com/in/abdurrahuman/"><i class="bx bxl-linkedin"></i></a>
+    </div>
+    <!-- Buttons -->
+    <div class="btns">
+      <a class="btn btn-primary" href="resume.pdf" download>Download CV</a>
+      <a class="btn btn-outline" href="#more">Read More…</a>
+    </div>
+  </div>
+</section>
+ <div class="about-headline">
+    <h2 id="our-service"> Our <span class="accent">Projects</span></h2>
+  </div>
+<div class="flip-container">
+
+  <!-- Card 1 -->
+  <div class="flip-card scroll-animate">
+    <div class="flip-card-inner">
+
+      <div class="flip-card-front">
+        <div class="reveal-box">
+          <img src="image/java.png" alt="Card Image">
+        </div>
+      </div>
+
+      <div class="flip-card-back">
+        <h3>Java Developer</h3>
+        <p>Passionate Java developer skilled in clean code & modern frameworks.</p>
+        <a href="https://www.hackerrank.com/profile/abdurrhuman592">
+          <button>Read More</button>
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="flip-card scroll-animate">
+    <div class="flip-card-inner">
+
+      <div class="flip-card-front">
+        <div class="reveal-box">
+          <img src="image/web image1.jpeg" alt="Card Image">
+        </div>
+      </div>
+
+      <div class="flip-card-back">
+        <h3>Web Designer</h3>
+        <p>Creating stunning, user-friendly, and responsive websites.</p>
+        <a href="https://www.hackerrank.com/profile/abdurrhuman592">
+          <button>Read More</button>
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="flip-card scroll-animate">
+    <div class="flip-card-inner">
+
+      <div class="flip-card-front">
+        <div class="reveal-box">
+          <img src="image/ui.png" alt="Card Image">
+        </div>
+      </div>
+
+      <div class="flip-card-back">
+        <h3>React Developer</h3>
+        <p>Building interactive and high-performance UIs.</p>
+        <a href="https://www.hackerrank.com/profile/abdurrhuman592">
+          <button>Read More</button>
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+ <!-- 2type cards sectiom -->
+    <div class="color-card">
+<div class="section-title"></div>
+<div class="scroll-container">
+  <div class="scroll-card">
+    <span class="scroll-card-label">Creative Design</span>
+    <img src="image/port1.jpg " alt="">
+    <div class="scroll-card-content">
+      <h2>Creative Design</h2>
+      <p>Beautiful hover animation with scroll effect.</p>
+      <a href="#" class="read-more">Read More</a>
+    </div>
+  </div>
+
+  <div class="scroll-card">
+    <span class="scroll-card-label">UX/UI</span>
+    <img src="../image/port2.jpg" alt="">
+    <div class="scroll-card-content">
+      <h2>UX/UI</h2>
+      <p> Creating smooth, interactive and responsive user interfaces..</p>
+      <a href="carshower.netlify.app" class="read-more">Read More</a>
+    </div>
+  </div>
+
+  <div class="scroll-card">
+    <span class="scroll-card-label">Java Dev</span>
+    <img src="../image/port3.jpg" alt="">
+    <div class="scroll-card-content">
+      <h2>Car Design</h2>
+      <p>Building robust, scalable, and secure backend systems.</p>
+      <a href="https://car-shower.netlify.app/" class="read-more">Read More</a>
+    </div>
+  </div>
+
+  <div class="scroll-card">
+    <span class="scroll-card-label">Web Design</span>
+    <img src="../image/port4.jpg" alt="">
+    <div class="scroll-card-content">
+      <h2>Frontend Design</h2>
+      <p>Crafting stunning and functional websites that stand out.</p>
+      <a href="https://phenomenal-lebkuchen-2f231c.netlify.app/" class="read-more">Read More</a>
+    </div>
+  </div>
+
+  <div class="scroll-card">
+    <span class="scroll-card-label">JavaScript</span>
+    <img src="../image/port5.jpg" alt="">
+    <div class="scroll-card-content">
+      <h2>Weather Dev</h2>
+      <p>React developer skilled in building dynamic, responsive, and
+              high-performance web applications with clean, reusable components.</p>
+      <a href="https://enchanting-souffle-8390a0.netlify.app/" class="read-more">Read More</a>
+    </div>
+  </div>
+
+  <div class="scroll-card">
+    <span class="scroll-card-label">Figma Design</span>
+    <img src="../image/port6.jpg" alt="">
+    <div class="scroll-card-content">
+      <h2>Figma Designer</h2>
+      <p>Design of UI</p>
+      <a href="https://www.figma.com/proto/eXxhEv82deFWLavs3F4Irv/apple-airpods?node-id=33-553&p=f&t=CXxY1cqLYYRu2KQG-0&scaling=contain&content-scaling=fixed&page-id=0%3A1" class="read-more">Read More</a>
+    </div>
+  </div>
+</div>
+
+    </div>
+<!-- Contact Section -->
+<section id="contact">
+  <h2 id="contact-section">Contact <span>Me!</span></h2>
+  <form  action="mailto:abdurrhuman592@gmail.com" method="post" enctype="text/plain"> 
+    <div class="form-row">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+    </div>
+    <div class="form-row">
+      <input type="tel" placeholder="Mobile Number" required>
+      <input type="text" placeholder="Email Subject" required>
+    </div>
+    <textarea placeholder="Your Message" required></textarea>
+    <div class="btn-row">
+      <button type="reset" class="btn clear-btn">Clear</button>
+      <button type="submit" class="btn send-btn">Send Message</button>
+    </div>
+  </form>
+</section>
+
+
+<!-- Footer Section -->
+<footer class="footer">
+    <div class="footer-top">
+        <h2>Subscribe For <span>Latest Updates</span></h2>
+        <form class="subscribe-form">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="footer-about">
+            <img src="../image/icon.png" alt="Logo" class="footer-logo">
+            <h3>Mr.A</h3>
+            <p>As a Java Full Stack Developer, I create powerful, secure, and scalable web applications...</p>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/abdurrhuman592"
+              ><i class="bx bxl-facebook"></i
+            ></a>
+            <a href="https://x.com/Alameen4375"
+              ><i class="bx bxl-twitter"></i
+            ></a>
+            <a href="https://www.instagram.com/mr_amee_3/"
+              ><i class="bx bxl-instagram"></i
+            ></a>
+            <a href="https://github.com/Alameen4375"
+              ><i class="bx bxl-github"></i
+            ></a>
+            <a href="https://www.linkedin.com/in/abdurrahuman/"><i class="bx bxl-linkedin"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            <h4>Company</h4>
+            <ul>
+                <li><a href="#home">My Account</a></li>
+                <li><a href="#about-us">About Us</a></li>
+                <li><a href="#our-service">Services</a></li>
+                <li><a href="#contact-section">Contacts</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-contact">
+            <h4>Contact</h4>
+            <p>Tenkasi,Tamilnadu,India</p>
+            <p>Phone: +91 88704 34582</p>
+            <p>Email: abdurrhuman592@gmail.com</p>
+        </div>
+    </div>
+</footer>
+</div>
+<script>
+  const hamburger = document.getElementById("hamburger");
+const navLinks  = document.getElementById("navLinks");
+const menuItems = document.querySelectorAll(".menu-item");
+
+// Toggle with X
+hamburger.addEventListener("click", (e) => {
+    e.stopPropagation();
+    hamburger.classList.toggle("active");
+    navLinks.classList.toggle("active");
+});
+
+// Click outside → close
+document.addEventListener("click", () => {
+    navLinks.classList.remove("active");
+    hamburger.classList.remove("active");
+});
+
+// Click item → close
+menuItems.forEach(item => {
+    item.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+        hamburger.classList.remove("active");
+    });
+});
+
+  // Animated Text Switcher Script  
+     const texts = ["firstText", "secondText", "thirdText"];
+  let index = 0;
+  function switchText() {
+    document.getElementById(texts[index]).classList.add("hidden");
+    index = (index + 1) % texts.length;
+    document.getElementById(texts[index]).classList.remove("hidden");
+  }
+  setInterval(switchText, 2500);
+  // Loading Screen Video Script
+  const loadBox = document.getElementById("load_video_container");
+const video = document.getElementById("load_video");
+
+// Remove loading screen only when video fully ends
+video.addEventListener("ended", function () {
+    loadBox.style.transition = "opacity 0.6s ease";
+    loadBox.style.opacity = "0";
+
+    setTimeout(() => {
+        loadBox.style.display = "none";
+    }, 600);
+});
+
+
+// Card flip script
+function animateOnScroll() {
+  const elements = document.querySelectorAll(".scroll-animate");
+
+  elements.forEach(el => {
+    const position = el.getBoundingClientRect().top;
+    const screenHeight = window.innerHeight;
+
+    if (position < screenHeight - 100) {
+      el.classList.add("show");
+    } else {
+      el.classList.remove("show");  
+    }
+  });
+}
+
+window.addEventListener("scroll", animateOnScroll);
+window.addEventListener("load", animateOnScroll);
+
+
+</script>
+
+</body>
+</html>
